@@ -1,2 +1,3 @@
 # bkg-demo
-This is my first Git Demo Repository
+This is my first Git Demo Repository.
+Author - Baibhaw Kumar Gupta
